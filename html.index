@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pooja Choudhary | Actor, Concept Writer &amp; Founder of Wow Entertainment</title>
+  <meta name="description" content="Official website of Pooja Choudhary — Mumbai-based Indian actor, concept writer, and founder of Wow Entertainment, known for 13 feature films across Hindi, Tamil, and Malayalam cinema." />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Pooja Choudhary",
+    "url": "https://poojachoudharyactress.github.io",
+    "jobTitle": ["Actor", "Concept Writer", "Founder"],
+    "homeLocation": {
+      "@type": "Place",
+      "name": "Mumbai, India"
+    },
+    "affiliation": {
+      "@type": "Organization",
+      "name": "Wow Entertainment"
+    },
+    "knowsAbout": [
+      "Acting",
+      "Hindi Cinema",
+      "Tamil Cinema",
+      "Malayalam Cinema",
+      "Concept Writing",
+      "Zero-Budget Filmmaking"
+    ]
+  }
+  </script>
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0f0f12;
+      color: #f4f4f6;
+      line-height: 1.6;
+    }
+    .container { max-width: 760px; margin: 0 auto; padding: 48px 20px; }
+    header { text-align: center; padding-bottom: 32px; border-bottom: 1px solid #26262e; }
+    h1 { font-size: 2.2rem; letter-spacing: 0.5px; margin-bottom: 8px; }
+    .subtitle { color: #d4af37; font-size: 1rem; font-weight: 500; }
+    section { margin-top: 32px; }
+    h2 { font-size: 1.25rem; color: #d4af37; margin-bottom: 12px; }
+    p { color: #d4d4dc; margin-bottom: 12px; }
+    ul { list-style: none; }
+    li {
+      background: #18181f;
+      border: 1px solid #26262e;
+      border-radius: 8px;
+      padding: 12px 16px;
+      margin-bottom: 10px;
+      color: #e4e4ec;
+    }
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid #26262e;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #8c8c99;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Pooja Choudhary</h1>
+      <p class="subtitle">Actor &bull; Concept Writer &bull; Founder, Wow Entertainment</p>
+    </header>
+
+    <section>
+      <h2>About</h2>
+      <p>
+        Pooja Choudhary is a Mumbai-based Indian actor, concept writer, and founder of
+        <strong>Wow Entertainment</strong>, known for 13 feature films across Hindi, Tamil,
+        and Malayalam cinema and her vision for zero-budget filmmaking.
+      </p>
+    </section>
+
+    <section>
+      <h2>Selected Credits</h2>
+      <ul>
+        <li><strong>Hero Ki Heroine</strong> &mdash; Feature Film</li>
+        <li><strong>Kamaal Dhamaal Malamaal</strong> &mdash; Directed by Priyadarshan</li>
+        <li><strong>Chikki Mukki</strong> &mdash; Feature Film</li>
+        <li><strong>The War of Kargil</strong> &mdash; Feature Film</li>
+        <li><strong>Music &amp; Television</strong> &mdash; 2 item songs, 2 music videos, commercials, and TV appearances including <em>Emotional Atyachar</em> and <em>Pehchan Kaun</em></li>
+        <li><strong>Theatre</strong> &mdash; Credits with Zee TV and Sanjna Kapoor</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Wow Entertainment</h2>
+      <p>
+        Production house founded by Pooja Choudhary dedicated to concept development and
+        zero-budget short films.
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 Pooja Choudhary &bull; Mumbai, India
+    </footer>
+  </div>
+</body>
+</html>
